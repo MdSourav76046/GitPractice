@@ -22,7 +22,6 @@ export default function LoginPage() {
 
     const onSubmit: SubmitHandler<LoginFormData> = async (data) => {
         console.log(data);
-        // After successful login, navigate to home page
         router.push('/');
     };
 
